@@ -1,0 +1,35 @@
+body{
+    background-color: white;
+    font-family: sans-serif;
+    padding: 30px;
+    display: flex;
+    justify-content:center;
+}
+
+.bento-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 250px 150px;
+    gap: 20px;
+    width: 800px; 
+}
+
+.bento-item{
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgb(227, 106, 106);
+    font-size: 20px;
+    font-weight: bold;
+    color: blueviolet;
+}
+
+.caja-1{
+grid-column: span 2;
+background-color: blue;
+color: white;    
+}
+
+.caja-4{
+    grid-column: span 4;
+}
