@@ -1,0 +1,27 @@
+body {
+    background-color: white;
+    color: navy;
+    font-family: Lucida Sans;
+    transition: 0.4s;
+    text-align: center;
+    padding-top:50px;
+    }
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 2px solid navy;
+}
+
+.modo-oscuro {
+    background-color: red;
+    color: white;
+}
+
+.modo-oscuro button {
+    border-color: white;
+    background-color: black;
+    color: white;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="Style_toggle.css">
+    <title>
+        Magia con Toggle
+    </title>
+        </head>
+
+        <body>
+            <h1 id="saludo">Mi Portafolio Creativo</h1>
+            <button onclick="cambiarTema()"> Cambiar Tema </button>
+
+            <script>
+                function cambiarTema() {
+                    let cuerpo = document.body;
+                    cuerpo.classList.toggle("modo-oscuro");
+                }
+            </script>
+
+        </body>
+</html>
