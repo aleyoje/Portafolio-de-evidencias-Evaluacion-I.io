@@ -1,0 +1,26 @@
+body
+{
+    background-color: #222; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh;
+}
+
+.polaroid {
+    background-color: rgb(219, 222, 194);
+    width: 300px;
+    padding: 15px;   /*Marco superior y lados*/
+    padding-bottom: 60px;   /*Espacio extra para el texto*/
+    box-shadow: 10px 20px rgba(10, 30, 30, 30);   /*Sombra realista*/
+    transform: rotate(-5deg);  /*Rotación de la polaroid*/
+    text-align: center;
+    font-family: Cambria;
+    color: #333;
+}
+
+ /*Opcional: Para que la imagen no se salga si cambian de tamaño*/
+.polaroid img {
+    width: 100%;
+    display: block;
+}
