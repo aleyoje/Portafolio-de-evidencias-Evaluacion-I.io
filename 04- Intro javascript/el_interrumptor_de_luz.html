@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+     <meta charset="UTF-8">
+     <title>El interrumptor de luz</title>
+ </head>
+
+  <body>
+     <h1 id="titulo-principal">Buenos días</h1>
+     <button onclick="ApagarLuz()">Dar click</button>
+
+  </body>
+
+   <script>
+
+    function ApagarLuz()
+    {
+    let elemento_titulo = document.getElementById("titulo-principal");
+    
+    elemento_titulo.innerHTML = "Buenas noches"; 
+    elemento_titulo.style.color = "white";
+    document.body.style.backgroundColor = "black";
+    document.body.style.color = "white";
+    }
+
+   </script>
+
+</html>

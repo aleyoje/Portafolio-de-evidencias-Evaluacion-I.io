@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+     <meta charset="UTF-8">
+     <title>Moodboard</title>
+ </head>
+
+  <body>
+     
+              <div class="decorTxt">
+                  <h1 id="titulo-principal">¿Cómo te sientes? </h1>
+
+                </div>
+
+         <div class="decorImg">
+
+        <img id = "imagen">
+
+        </div>
+        
+        
+        <div class="decorButtons">
+
+     <button onclick="botonFeliz()">Feliz</button>
+     <button onclick="botonTriste()">Triste</button>
+     <button onclick="botonEnojado()">Enojado</button>
+     
+            </div>
+
+  </body>
+
+   <script>
+
+    function botonFeliz()
+    {
+         let contenedor = document.getElementById("imagen");
+             contenedor.src = "happy-yip.jpg";
+             let elemento_titulo = document.getElementById("titulo-principal");
+             elemento_titulo.innerHTML = "Muy feliz"; 
+             elemento_titulo.style.color = "Fuchsia";
+    }
+
+    function botonTriste()
+    {
+            let contenedor = document.getElementById("imagen");
+            contenedor.src = "sad-man.jpg";
+             let elemento_titulo = document.getElementById("titulo-principal");
+             elemento_titulo.innerHTML = "Muy triste"; 
+                elemento_titulo.style.color = "Navy";
+
+    }
+
+    function botonEnojado()
+    {
+             let contenedor = document.getElementById("imagen");
+             contenedor.src = "angry-woman.jpg";
+             let elemento_titulo = document.getElementById("titulo-principal");
+             elemento_titulo.innerHTML = "Muy enojado"; 
+             elemento_titulo.style.color = "Maroon";
+    }
+
+   </script>
+
+    <style>
+
+           .decorTxt {
+        
+        align-items: center;
+        font-family: Helvetica;
+        text-align: center;
+       
+    }
+
+      .decorImg {
+        
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+         
+    }
+    
+     .decorButtons {
+        
+        align-items: center;
+        font-family: Helvetica;
+        text-align: center;
+       
+        position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    } 
+
+    </style>
+
+</html>
